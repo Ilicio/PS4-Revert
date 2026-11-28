@@ -2,6 +2,8 @@
 
 Aplicação desktop para Windows construída em **.NET 8 + WinForms + WebView2** para conduzir, de forma guiada e segura, o procedimento de gravação das memórias **NOR** e **Syscon** no PlayStation 4 utilizando a placa **Teensy++ 2.0** e o utilitário **WeeTools**.
 
+![Interface principal do PS4 Revert](imagens/tela.png)
+
 > ⚠️ **Aviso importante:** A escrita direta nas memórias **NOR** e **Syscon** envolve risco físico e lógico caso backups inválidos ou conexões incorretas sejam utilizados. Mantenha sempre cópias íntegras dos dumps originais do seu console e nunca compartilhe dumps pessoais publicamente.
 
 ---
