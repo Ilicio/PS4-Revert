@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PS4 Revert</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark" id="brand-mark"></div>
+        <div>
+          <span class="name">PS4 Revert</span>
+        </div>
+      </div>
+
+      <div class="nav-label">FLUXO PRINCIPAL</div>
+      <button class="nav-item active" data-view="wizard" type="button">
+        <svg class="ico sm" data-icon="undo"></svg>
+        <span>Assistente</span>
+        <span class="badge" id="badge-wizard">1/4</span>
+      </button>
+      <button class="nav-item" data-view="teensy" type="button">
+        <svg class="ico sm" data-icon="swap"></svg>
+        <span>Módulo Teensy</span>
+        <span class="badge" id="badge-teensy">—</span>
+      </button>
+      <button class="nav-item" data-view="weetools" type="button">
+        <svg class="ico sm" data-icon="database"></svg>
+        <span>Módulo WeeTools</span>
+        <span class="badge" id="badge-weetools">—</span>
+      </button>
+      <button class="nav-item" data-view="logs" type="button">
+        <svg class="ico sm" data-icon="file"></svg>
+        <span>Logs</span>
+        <span class="badge" id="badge-logs">0</span>
+      </button>
+
+      <div class="spacer"></div>
+
+      <button class="nav-item" data-view="settings" type="button">
+        <svg class="ico sm" data-icon="gear"></svg>
+        <span>Configurações</span>
+      </button>
+      <button class="nav-item" id="btn-about" data-act="open-about" type="button">
+        <svg class="ico sm" data-icon="info"></svg>
+        <span>Sobre</span>
+      </button>
+
+      <div class="account-box" id="hw-box">
+        <div class="acc-name">Verificando USB...</div>
+        <div class="acc-mode">Aguardando leitura inicial</div>
+        <a href="#" id="btn-refresh-hw">Atualizar status</a>
+      </div>
+    </aside>
+
+    <main class="main" id="main-scroll">
+      <header class="toolbar">
+        <span class="tb-title" id="tb-title">PS4 Revert</span>
+        <span class="tb-status" id="tb-status">Aguardando Teensy</span>
+        <div class="tb-actions" id="tb-actions"></div>
+      </header>
+
+      <div id="global-job-slot"></div>
+      <div class="page" id="page-root"></div>
+    </main>
+  </div>
+
+  <div id="modal-root"></div>
+  <div class="toasts" id="toasts"></div>
+
+  <script src="icons.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

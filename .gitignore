@@ -1,0 +1,23 @@
+# Build e artefatos .NET
+**/bin/
+**/obj/
+.vs/
+*.user
+*.suo
+*.cache
+
+# Saídas de publicação e instalador
+publish/
+dist/
+
+# Dumps e backups pessoais do console PS4
+dumps/
+dumps/*.bin
+
+# Binários e firmwares de terceiros
+ps4-wee-tools-pro-1.0.5.exe
+teensy/ps4-teensy-1.58.exe
+teensy/*.hex
+
+# Logs locais
+*.log

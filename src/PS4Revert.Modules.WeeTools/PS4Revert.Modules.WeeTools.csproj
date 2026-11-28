@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>PS4Revert.Modules.WeeTools</RootNamespace>
+    <AssemblyName>PS4Revert.Modules.WeeTools</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\PS4Revert.Core\PS4Revert.Core.csproj" />
+  </ItemGroup>
+
+</Project>

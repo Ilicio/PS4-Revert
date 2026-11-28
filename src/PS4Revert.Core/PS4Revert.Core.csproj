@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>PS4Revert.Core</RootNamespace>
+    <AssemblyName>PS4Revert.Core</AssemblyName>
+  </PropertyGroup>
+
+</Project>

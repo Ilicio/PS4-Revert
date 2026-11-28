@@ -1,0 +1,18 @@
+* text=auto
+
+*.cs text diff=csharp
+*.csproj text
+*.sln text
+*.ps1 text eol=crlf
+*.iss text eol=crlf
+*.html text
+*.css text
+*.js text
+*.md text
+*.json text
+
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.bmp binary
+*.ico binary
